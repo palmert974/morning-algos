@@ -1,0 +1,523 @@
+{
+  "Bubble Sort Starter": {
+    "prefix": "!bubbleSort",
+    "body": [
+      "/**",
+      " * Bubble Sort - Compare adjacent elements and swap if needed",
+      " * Time: Best O(n), Avg/Worst O(n²), Space: O(1)",
+      " */",
+      "function bubbleSort(numbers) {",
+      "  // TODO: Implement bubble sort",
+      "  // Hint: Use nested loops or while loop with swap flag",
+      "  ",
+      "  return numbers;",
+      "}",
+      "",
+      "// Test",
+      "console.log(bubbleSort([9, 2, 5, 6, 4, 3, 7, 10, 1, 8]));"
+    ]
+  },
+  
+  "Selection Sort Starter": {
+    "prefix": "!selectionSort",
+    "body": [
+      "/**",
+      " * Selection Sort - Find minimum and place at beginning",
+      " * Time: O(n²), Space: O(1)",
+      " */",
+      "function selectionSort(numbers) {",
+      "  // TODO: Find min element, swap with current position",
+      "  // Hint: Use nested loops",
+      "  ",
+      "  return numbers;",
+      "}",
+      "",
+      "console.log(selectionSort([9, 2, 5, 6, 4]));"
+    ]
+  },
+  
+  "String Encode Starter": {
+    "prefix": "!stringEncode",
+    "body": [
+      "/**",
+      " * Compress consecutive characters: 'aaabbc' -> 'a3b2c1'",
+      " * Return original if encoded is not shorter",
+      " */",
+      "function stringEncode(str) {",
+      "  // TODO: Count consecutive chars",
+      "  ",
+      "  return str;",
+      "}",
+      "",
+      "console.log(stringEncode('aaaabbcddd')); // 'a4b2c1d3'"
+    ]
+  },
+  
+  "String Decode Starter": {
+    "prefix": "!stringDecode",
+    "body": [
+      "/**",
+      " * Decode: 'a3b2' -> 'aaabb'",
+      " */",
+      "function stringDecode(str) {",
+      "  // TODO: Parse char and number, repeat char",
+      "  ",
+      "  return '';",
+      "}",
+      "",
+      "console.log(stringDecode('a3b2c1d3'));"
+    ]
+  },
+  
+  "Reverse Words Starter": {
+    "prefix": "!reverseWords",
+    "body": [
+      "/**",
+      " * Reverse letters in each word: 'hello world' -> 'olleh dlrow'",
+      " */",
+      "function reverseWords(str) {",
+      "  // TODO: Split words, reverse each word's letters",
+      "  ",
+      "  return str;",
+      "}",
+      "",
+      "console.log(reverseWords('hello world'));"
+    ]
+  },
+  
+  "Reverse Word Order Starter": {
+    "prefix": "!reverseWordOrder",
+    "body": [
+      "/**",
+      " * Reverse word order: 'This is test' -> 'test is This'",
+      " */",
+      "function reverseWordOrder(wordsStr) {",
+      "  // TODO: Split and reverse order of words",
+      "  ",
+      "  return wordsStr;",
+      "}",
+      "",
+      "console.log(reverseWordOrder('This is a test'));"
+    ]
+  },
+  
+  "Acronymize Starter": {
+    "prefix": "!acronymize",
+    "body": [
+      "/**",
+      " * Create acronym: 'object oriented programming' -> 'OOP'",
+      " */",
+      "function acronymize(wordsStr) {",
+      "  // TODO: Get first letter of each word, uppercase",
+      "  ",
+      "  return '';",
+      "}",
+      "",
+      "console.log(acronymize('object oriented programming'));"
+    ]
+  },
+  
+  "Book Index Starter": {
+    "prefix": "!bookIndex",
+    "body": [
+      "/**",
+      " * Format pages: [1,2,3,7,9] -> '1-3, 7, 9'",
+      " */",
+      "function bookIndex(arr) {",
+      "  // TODO: Find consecutive ranges",
+      "  ",
+      "  return '';",
+      "}",
+      "",
+      "console.log(bookIndex([1, 13, 14, 15, 37, 38, 70]));"
+    ]
+  },
+  
+  "Parentheses Valid Starter": {
+    "prefix": "!parensValid",
+    "body": [
+      "/**",
+      " * Check if parentheses are valid",
+      " */",
+      "function parensValid(str) {",
+      "  // TODO: Track opening/closing count",
+      "  // Never let closing exceed opening",
+      "  ",
+      "  return true;",
+      "}",
+      "",
+      "console.log(parensValid('Y(3(p)p(3)r)s')); // true"
+    ]
+  },
+  
+  "Braces Valid Starter": {
+    "prefix": "!bracesValid",
+    "body": [
+      "/**",
+      " * Validate (), [], {} matching",
+      " */",
+      "function bracesValid(str) {",
+      "  // TODO: Use stack for matching pairs",
+      "  const stack = [];",
+      "  const pairs = {'(': ')', '[': ']', '{': '}'};",
+      "  ",
+      "  return true;",
+      "}",
+      "",
+      "console.log(bracesValid('W(a{t}s[o(n{ c}o)m]e )'));"
+    ]
+  },
+  
+  "Join Array Starter": {
+    "prefix": "!joinArray",
+    "body": [
+      "/**",
+      " * Join array with separator: [1,2,3] -> '1, 2, 3'",
+      " */",
+      "function join(arr, separator = ', ') {",
+      "  // TODO: Build string with separator",
+      "  ",
+      "  return '';",
+      "}",
+      "",
+      "console.log(join([1, 2, 3], ', '));"
+    ]
+  },
+  
+  "Flatten 2D Array Starter": {
+    "prefix": "!flatten2d",
+    "body": [
+      "/**",
+      " * Flatten 2D array: [[1,2],[3,4]] -> [1,2,3,4]",
+      " */",
+      "function flatten2dArray(arr2d) {",
+      "  // TODO: Nested loops to extract all elements",
+      "  const result = [];",
+      "  ",
+      "  return result;",
+      "}",
+      "",
+      "console.log(flatten2dArray([[1, 2], [3, 4]]));"
+    ]
+  },
+  
+  "Sum Array Columns Starter": {
+    "prefix": "!sumColumns",
+    "body": [
+      "/**",
+      " * Sum columns: [1,2] + [3,4] -> [4,6]",
+      " */",
+      "function sumArrColumns(nums1, nums2) {",
+      "  // TODO: Add corresponding indices",
+      "  const result = [];",
+      "  ",
+      "  return result;",
+      "}",
+      "",
+      "console.log(sumArrColumns([20, 10], [10, 30]));"
+    ]
+  },
+  
+  "Balance Point Starter": {
+    "prefix": "!balancePoint",
+    "body": [
+      "/**",
+      " * Find if left sum equals right sum BETWEEN indices",
+      " */",
+      "function balancePoint(nums) {",
+      "  // TODO: Calculate total, check each split point",
+      "  ",
+      "  return false;",
+      "}",
+      "",
+      "console.log(balancePoint([1, 2, 3, 4, 10])); // true"
+    ]
+  },
+  
+  "Balance Index Starter": {
+    "prefix": "!balanceIndex",
+    "body": [
+      "/**",
+      " * Find index where left sum = right sum (excluding index)",
+      " */",
+      "function balanceIndex(nums) {",
+      "  // TODO: Check each index as pivot",
+      "  ",
+      "  return -1;",
+      "}",
+      "",
+      "console.log(balanceIndex([-2, 5, 7, 0, 3])); // 2"
+    ]
+  },
+  
+  "Longest Streak Starter": {
+    "prefix": "!longestStreak",
+    "body": [
+      "/**",
+      " * Find longest consecutive sequence length",
+      " * Time: O(n)",
+      " */",
+      "function longestConsecutive(nums) {",
+      "  // TODO: Use Set, find sequence starts",
+      "  ",
+      "  return 0;",
+      "}",
+      "",
+      "console.log(longestConsecutive([100, 4, 200, 1, 3, 2])); // 4"
+    ]
+  },
+  
+  "Dedupe Sorted Starter": {
+    "prefix": "!dedupeSorted",
+    "body": [
+      "/**",
+      " * Remove duplicates from sorted array",
+      " */",
+      "function dedupeSorted(nums) {",
+      "  // TODO: Compare with previous element",
+      "  const result = [];",
+      "  ",
+      "  return result;",
+      "}",
+      "",
+      "console.log(dedupeSorted([1, 1, 2, 2, 3])); // [1, 2, 3]"
+    ]
+  },
+  
+  "First Non-Repeated Starter": {
+    "prefix": "!firstNonRepeated",
+    "body": [
+      "/**",
+      " * Find first integer that appears only once",
+      " */",
+      "function firstNonRepeated(nums) {",
+      "  // TODO: Count occurrences, find first with count 1",
+      "  const counts = {};",
+      "  ",
+      "  return null;",
+      "}",
+      "",
+      "console.log(firstNonRepeated([3, 5, 4, 3, 4, 6, 5])); // 6"
+    ]
+  },
+  
+  "Missing Value Starter": {
+    "prefix": "!missingValue",
+    "body": [
+      "/**",
+      " * Find missing integer in consecutive sequence",
+      " */",
+      "function missingValue(unorderedNums) {",
+      "  // TODO: Find min/max, check what's missing",
+      "  ",
+      "  return null;",
+      "}",
+      "",
+      "console.log(missingValue([3, 0, 1])); // 2"
+    ]
+  },
+  
+  "Index of Min Value Starter": {
+    "prefix": "!indexOfMinVal",
+    "body": [
+      "/**",
+      " * Return index of smallest number",
+      " */",
+      "function indexOfMinVal(nums) {",
+      "  // TODO: Track min value and its index",
+      "  if (nums.length === 0) return -1;",
+      "  ",
+      "  return 0;",
+      "}",
+      "",
+      "console.log(indexOfMinVal([5, 2, 3])); // 1"
+    ]
+  },
+  
+  "Reverse Array Starter": {
+    "prefix": "!reverseArr",
+    "body": [
+      "/**",
+      " * Reverse array in-place",
+      " */",
+      "function reverseArr(items) {",
+      "  // TODO: Swap elements from ends toward middle",
+      "  ",
+      "  return items;",
+      "}",
+      "",
+      "console.log(reverseArr([1, 2, 3])); // [3, 2, 1]"
+    ]
+  },
+  
+  "Build Char Frequency Starter": {
+    "prefix": "!buildCharFrequency",
+    "body": [
+      "/**",
+      " * Count character frequency (ignore spaces, case-insensitive)",
+      " */",
+      "function buildCharFrequency(str) {",
+      "  // TODO: Build frequency map",
+      "  const freq = {};",
+      "  ",
+      "  return freq;",
+      "}",
+      "",
+      "console.log(buildCharFrequency('hello world'));"
+    ]
+  },
+  
+  "Is Anagram Starter": {
+    "prefix": "!isAnagram",
+    "body": [
+      "/**",
+      " * Check if two strings are anagrams",
+      " */",
+      "function isAnagram(s1, s2) {",
+      "  // TODO: Compare character frequencies",
+      "  ",
+      "  return false;",
+      "}",
+      "",
+      "console.log(isAnagram('listen', 'silent')); // true"
+    ]
+  },
+  
+  "Recursive Sigma Starter": {
+    "prefix": "!recursiveSigma",
+    "body": [
+      "/**",
+      " * Sum 1 to n recursively",
+      " */",
+      "function recursiveSigma(num) {",
+      "  // TODO: Base case and recursive case",
+      "  if (num <= 0) return 0;",
+      "  ",
+      "  return 0;",
+      "}",
+      "",
+      "console.log(recursiveSigma(5)); // 15"
+    ]
+  },
+  
+  "Recursive Sum Array Starter": {
+    "prefix": "!recursiveSumArr",
+    "body": [
+      "/**",
+      " * Sum array recursively",
+      " */",
+      "function recursiveSumArr(nums) {",
+      "  // TODO: Base case and recursive case",
+      "  if (nums.length === 0) return 0;",
+      "  ",
+      "  return 0;",
+      "}",
+      "",
+      "console.log(recursiveSumArr([1, 2, 3])); // 6"
+    ]
+  },
+  
+  "Fibonacci Starter": {
+    "prefix": "!fibonacci",
+    "body": [
+      "/**",
+      " * Calculate nth Fibonacci number",
+      " */",
+      "function fibonacci(num) {",
+      "  // TODO: Base cases and recursive case",
+      "  if (num <= 1) return num;",
+      "  ",
+      "  return 0;",
+      "}",
+      "",
+      "console.log(fibonacci(8)); // 21"
+    ]
+  },
+  
+  "Binary Search Recursive Starter": {
+    "prefix": "!binarySearch",
+    "body": [
+      "/**",
+      " * Binary search recursively",
+      " */",
+      "function binarySearch(sortedNums, searchNum, left = 0, right = sortedNums.length - 1) {",
+      "  // TODO: Base case, find mid, recurse on half",
+      "  if (left > right) return false;",
+      "  ",
+      "  return false;",
+      "}",
+      "",
+      "console.log(binarySearch([1, 3, 5, 6], 4)); // false"
+    ]
+  },
+  
+  "Binary Search Iterative Starter": {
+    "prefix": "!binarySearchIterative",
+    "body": [
+      "/**",
+      " * Binary search with loop",
+      " */",
+      "function binarySearch(sortedNumbers, searchNum) {",
+      "  // TODO: Use while loop, adjust left/right",
+      "  let left = 0;",
+      "  let right = sortedNumbers.length - 1;",
+      "  ",
+      "  return false;",
+      "}",
+      "",
+      "console.log(binarySearch([1, 3, 5, 6], 5)); // true"
+    ]
+  },
+  
+  "Factorial Starter": {
+    "prefix": "!factorial",
+    "body": [
+      "/**",
+      " * Calculate factorial",
+      " */",
+      "function factorial(n) {",
+      "  // TODO: Base case and recursive case",
+      "  if (n === 0 || n === 1) return 1;",
+      "  ",
+      "  return 1;",
+      "}",
+      "",
+      "console.log(factorial(5)); // 120"
+    ]
+  },
+  
+  "Linked List Starter": {
+    "prefix": "!linkedList",
+    "body": [
+      "class ListNode {",
+      "  constructor(data) {",
+      "    this.data = data;",
+      "    this.next = null;",
+      "  }",
+      "}",
+      "",
+      "class SinglyLinkedList {",
+      "  constructor() {",
+      "    this.head = null;",
+      "  }",
+      "",
+      "  isEmpty() {",
+      "    // TODO",
+      "    return true;",
+      "  }",
+      "",
+      "  insertAtBack(data) {",
+      "    // TODO",
+      "    return this;",
+      "  }",
+      "",
+      "  insertAtFront(data) {",
+      "    // TODO",
+      "    return this;",
+      "  }",
+      "}",
+      "",
+      "const list = new SinglyLinkedList();"
+    ]
+  }
+}
